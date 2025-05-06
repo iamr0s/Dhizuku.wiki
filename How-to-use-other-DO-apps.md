@@ -1,3 +1,7 @@
+## Operation confirmed apps
+
+- [**Test DPC**](https://github.com/googlesamples/android-testdpc)
+
 ## Install Xposed module
 
 ### If root
