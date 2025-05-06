@@ -1,0 +1,3 @@
+# Welcome to the Dhizuku wiki!
+
+Work in progress...
